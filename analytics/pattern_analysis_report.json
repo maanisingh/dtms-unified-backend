@@ -1,0 +1,734 @@
+{
+  "timestamp": "2025-10-17T07:02:54.017462",
+  "analysis_period_days": 730,
+  "total_records_analyzed": 17640,
+  "patterns": {
+    "seasonal": {
+      "peak_demand_month": 1,
+      "peak_demand_value": 33464.62133565485,
+      "lowest_demand_month": 7,
+      "lowest_demand_value": 23607.4472447326,
+      "winter_avg_demand_mw": 32132.17278880891,
+      "summer_avg_demand_mw": 23921.47187376975,
+      "seasonal_swing_pct": 34.323560683748376,
+      "monthly_breakdown": [
+        {
+          "month": 1,
+          "avg_demand": 33464.62133565485,
+          "max_demand": 45896.59782187906,
+          "min_demand": 17569.792889340744,
+          "avg_renewable": 21.76980673165107,
+          "avg_carbon": 373.8056764392212
+        },
+        {
+          "month": 2,
+          "avg_demand": 31836.13874733638,
+          "max_demand": 44430.35498228968,
+          "min_demand": 16998.61501595157,
+          "avg_renewable": 24.79072664185557,
+          "avg_carbon": 363.23245675350546
+        },
+        {
+          "month": 3,
+          "avg_demand": 29170.88600643019,
+          "max_demand": 40049.01978693783,
+          "min_demand": 15906.764939181787,
+          "avg_renewable": 26.304065779934874,
+          "avg_carbon": 357.935769770228
+        },
+        {
+          "month": 4,
+          "avg_demand": 27170.23990780027,
+          "max_demand": 37350.02672336325,
+          "min_demand": 14900.451397927578,
+          "avg_renewable": 30.62050857328255,
+          "avg_carbon": 342.828219993511
+        },
+        {
+          "month": 5,
+          "avg_demand": 25366.914429503744,
+          "max_demand": 34984.58887044016,
+          "min_demand": 13935.714911740735,
+          "avg_renewable": 32.5515808052117,
+          "avg_carbon": 336.069467181759
+        },
+        {
+          "month": 6,
+          "avg_demand": 24217.68177556156,
+          "max_demand": 33596.48957819216,
+          "min_demand": 13338.698676941269,
+          "avg_renewable": 35.41152145310088,
+          "avg_carbon": 326.0596749141469
+        },
+        {
+          "month": 7,
+          "avg_demand": 23607.4472447326,
+          "max_demand": 32411.19393854217,
+          "min_demand": 12880.7784413839,
+          "avg_renewable": 33.724570441309936,
+          "avg_carbon": 331.96400345541514
+        },
+        {
+          "month": 8,
+          "avg_demand": 23939.286601015097,
+          "max_demand": 33185.65968569356,
+          "min_demand": 13206.639604947382,
+          "avg_renewable": 34.5373436122507,
+          "avg_carbon": 329.1192973571226
+        },
+        {
+          "month": 9,
+          "avg_demand": 25327.92912024708,
+          "max_demand": 33432.56436166586,
+          "min_demand": 13965.931805063141,
+          "avg_renewable": 32.25253324417742,
+          "avg_carbon": 337.116133645379
+        },
+        {
+          "month": 10,
+          "avg_demand": 27613.783567582726,
+          "max_demand": 36422.32004194221,
+          "min_demand": 15159.137467090875,
+          "avg_renewable": 27.29722339468657,
+          "avg_carbon": 354.4597181185971
+        },
+        {
+          "month": 11,
+          "avg_demand": 30294.749967552478,
+          "max_demand": 43048.18924071348,
+          "min_demand": 16408.856038956354,
+          "avg_renewable": 24.74338243319468,
+          "avg_carbon": 363.3981614838186
+        },
+        {
+          "month": 12,
+          "avg_demand": 31095.75828343551,
+          "max_demand": 44651.58566619719,
+          "min_demand": 16968.7172669242,
+          "avg_renewable": 25.200793013333996,
+          "avg_carbon": 361.79722445333095
+        }
+      ]
+    },
+    "peak_hours": {
+      "peak_hours": [
+        17,
+        18,
+        11,
+        19,
+        16,
+        10
+      ],
+      "off_peak_hours": [
+        3,
+        2,
+        4,
+        1,
+        0,
+        5
+      ],
+      "evening_peak_avg_mw": 33431.55365746067,
+      "morning_peak_avg_mw": 30045.972069233536,
+      "hourly_breakdown": [
+        {
+          "hour": 0,
+          "avg_demand": 20329.47672816825,
+          "max_demand": 26828.32469315729,
+          "avg_renewable": 35.083210177563465,
+          "avg_carbon": 327.2087643785279
+        },
+        {
+          "hour": 1,
+          "avg_demand": 18899.81985836317,
+          "max_demand": 24862.877763052617,
+          "avg_renewable": 37.267043236078386,
+          "avg_carbon": 319.5653486737256
+        },
+        {
+          "hour": 2,
+          "avg_demand": 18016.06581430451,
+          "max_demand": 23742.75955624606,
+          "avg_renewable": 38.61136873179457,
+          "avg_carbon": 314.8602094387191
+        },
+        {
+          "hour": 3,
+          "avg_demand": 17443.33589948145,
+          "max_demand": 22963.96867989465,
+          "avg_renewable": 39.446988325781284,
+          "avg_carbon": 311.9355408597656
+        },
+        {
+          "hour": 4,
+          "avg_demand": 18034.62260667638,
+          "max_demand": 23745.1337885663,
+          "avg_renewable": 37.98849040976865,
+          "avg_carbon": 317.0402835658097
+        },
+        {
+          "hour": 5,
+          "avg_demand": 20396.6898239005,
+          "max_demand": 26827.848134049993,
+          "avg_renewable": 33.336707126291614,
+          "avg_carbon": 333.32152505797944
+        },
+        {
+          "hour": 6,
+          "avg_demand": 24753.066801098877,
+          "max_demand": 32564.25544954737,
+          "avg_renewable": 27.67425186878901,
+          "avg_carbon": 353.14011845923835
+        },
+        {
+          "hour": 7,
+          "avg_demand": 27662.920423146978,
+          "max_demand": 36353.43255983837,
+          "avg_renewable": 25.034972664944537,
+          "avg_carbon": 362.3775956726941
+        },
+        {
+          "hour": 8,
+          "avg_demand": 30520.58434631464,
+          "max_demand": 40167.96894504869,
+          "avg_renewable": 23.66611007208948,
+          "avg_carbon": 367.1686147476869
+        },
+        {
+          "hour": 9,
+          "avg_demand": 31954.41143823898,
+          "max_demand": 42143.40084392351,
+          "avg_renewable": 23.955875279181356,
+          "avg_carbon": 366.1544365228653
+        },
+        {
+          "hour": 10,
+          "avg_demand": 32442.8096142757,
+          "max_demand": 42884.086093704514,
+          "avg_renewable": 25.558915125507973,
+          "avg_carbon": 360.54379706072234
+        },
+        {
+          "hour": 11,
+          "avg_demand": 33268.76023081265,
+          "max_demand": 44060.15094100852,
+          "avg_renewable": 26.396280039932535,
+          "avg_carbon": 357.61301986023614
+        },
+        {
+          "hour": 12,
+          "avg_demand": 32327.767483730244,
+          "max_demand": 42876.73772606415,
+          "avg_renewable": 28.334861091594327,
+          "avg_carbon": 350.82798617941995
+        },
+        {
+          "hour": 13,
+          "avg_demand": 31719.75033928598,
+          "max_demand": 42158.049027738365,
+          "avg_renewable": 29.62168330673544,
+          "avg_carbon": 346.32410842642594
+        },
+        {
+          "hour": 14,
+          "avg_demand": 31135.792283266095,
+          "max_demand": 41384.066978953124,
+          "avg_renewable": 30.10843307126628,
+          "avg_carbon": 344.620484250568
+        },
+        {
+          "hour": 15,
+          "avg_demand": 31688.638817121388,
+          "max_demand": 42146.03581054434,
+          "avg_renewable": 29.242212810156442,
+          "avg_carbon": 347.65225516445264
+        },
+        {
+          "hour": 16,
+          "avg_demand": 33165.645151149576,
+          "max_demand": 44038.0747263944,
+          "avg_renewable": 27.113235877365163,
+          "avg_carbon": 355.1036744292218
+        },
+        {
+          "hour": 17,
+          "avg_demand": 34632.08262661742,
+          "max_demand": 45896.59782187906,
+          "avg_renewable": 24.795591251553738,
+          "avg_carbon": 363.21543061956186
+        },
+        {
+          "hour": 18,
+          "avg_demand": 34068.39590315634,
+          "max_demand": 45204.013660213874,
+          "avg_renewable": 24.075518027140696,
+          "avg_carbon": 365.73568690500775
+        },
+        {
+          "hour": 19,
+          "avg_demand": 33212.73488514094,
+          "max_demand": 44037.50009743667,
+          "avg_renewable": 23.69220965096171,
+          "avg_carbon": 367.077266221634
+        },
+        {
+          "hour": 20,
+          "avg_demand": 31813.001214927972,
+          "max_demand": 42146.55594786118,
+          "avg_renewable": 23.739566342922124,
+          "avg_carbon": 366.9115177997726
+        },
+        {
+          "hour": 21,
+          "avg_demand": 28965.334314638072,
+          "max_demand": 38321.87135662409,
+          "avg_renewable": 25.131163087325803,
+          "avg_carbon": 362.0409291943597
+        },
+        {
+          "hour": 22,
+          "avg_demand": 26083.89014204992,
+          "max_demand": 34456.648048842006,
+          "avg_renewable": 27.79475863516958,
+          "avg_carbon": 352.71834477690635
+        },
+        {
+          "hour": 23,
+          "avg_demand": 23224.509208635798,
+          "max_demand": 30650.511653560367,
+          "avg_renewable": 30.991040941319365,
+          "avg_carbon": 341.53135670538217
+        }
+      ]
+    },
+    "weekday_weekend": {
+      "weekday_avg_demand_mw": 28079.799990355026,
+      "weekend_avg_demand_mw": 26869.508119839804,
+      "weekend_reduction_pct": 4.310186934846184,
+      "daily_breakdown": [
+        {
+          "day_of_week": 0,
+          "day_name": "Mon",
+          "avg_demand": 24605.114593816263,
+          "avg_renewable": 33.038736799554464,
+          "avg_carbon": 334.3644212015594
+        },
+        {
+          "day_of_week": 1,
+          "day_name": "Tue",
+          "avg_demand": 28869.638682116976,
+          "avg_renewable": 28.56018871265653,
+          "avg_carbon": 350.03933950570195
+        },
+        {
+          "day_of_week": 2,
+          "day_name": "Wed",
+          "avg_demand": 28903.570850952252,
+          "avg_renewable": 28.276400084332565,
+          "avg_carbon": 351.03259970483606
+        },
+        {
+          "day_of_week": 3,
+          "day_name": "Thu",
+          "avg_demand": 29004.01647720359,
+          "avg_renewable": 27.06421770128744,
+          "avg_carbon": 355.2752380454941
+        },
+        {
+          "day_of_week": 4,
+          "day_name": "Fri",
+          "avg_demand": 29016.659347686036,
+          "avg_renewable": 27.453299007820046,
+          "avg_carbon": 353.9134534726297
+        },
+        {
+          "day_of_week": 5,
+          "day_name": "Sat",
+          "avg_demand": 29059.162998745494,
+          "avg_renewable": 27.293401220818314,
+          "avg_carbon": 354.47309572713596
+        },
+        {
+          "day_of_week": 6,
+          "day_name": "Sun",
+          "avg_demand": 24679.853240934113,
+          "avg_renewable": 32.14292653827599,
+          "avg_carbon": 337.49975711603383
+        }
+      ]
+    },
+    "renewable_trends": {
+      "overall_trend_pct_per_month": 0.018692479152628755,
+      "best_renewable_month": "2024-08",
+      "best_renewable_pct": 36.065786528158434,
+      "worst_renewable_month": "2025-01",
+      "worst_renewable_pct": 18.847721080537948,
+      "monthly_trends": [
+        {
+          "year": 2023,
+          "month": 10,
+          "avg_renewable_pct": 29.43867223401607,
+          "avg_wind_mw": 7363.333333333333,
+          "avg_solar_mw": 343.8988095238095
+        },
+        {
+          "year": 2023,
+          "month": 11,
+          "avg_renewable_pct": 26.899283375620435,
+          "avg_wind_mw": 7518.333333333333,
+          "avg_solar_mw": 217.85416666666666
+        },
+        {
+          "year": 2023,
+          "month": 12,
+          "avg_renewable_pct": 26.798235632039628,
+          "avg_wind_mw": 7718.4946236559135,
+          "avg_solar_mw": 119.46908602150538
+        },
+        {
+          "year": 2024,
+          "month": 1,
+          "avg_renewable_pct": 24.691892382764202,
+          "avg_wind_mw": 7628.387096774193,
+          "avg_solar_mw": 200.6720430107527
+        },
+        {
+          "year": 2024,
+          "month": 2,
+          "avg_renewable_pct": 26.206718820122738,
+          "avg_wind_mw": 7562.758620689655,
+          "avg_solar_mw": 259.1954022988506
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "avg_renewable_pct": 28.57013436705283,
+          "avg_wind_mw": 7432.580645161291,
+          "avg_solar_mw": 492.0430107526882
+        },
+        {
+          "year": 2024,
+          "month": 4,
+          "avg_renewable_pct": 32.47024986444372,
+          "avg_wind_mw": 7722.580645161291,
+          "avg_solar_mw": 789.4354838709677
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "avg_renewable_pct": 32.04438860328006,
+          "avg_wind_mw": 6870.322580645161,
+          "avg_solar_mw": 1020.2822580645161
+        },
+        {
+          "year": 2024,
+          "month": 6,
+          "avg_renewable_pct": 35.02279743759241,
+          "avg_wind_mw": 6988.333333333333,
+          "avg_solar_mw": 1214.1180555555557
+        },
+        {
+          "year": 2024,
+          "month": 7,
+          "avg_renewable_pct": 35.756686749722945,
+          "avg_wind_mw": 7191.935483870968,
+          "avg_solar_mw": 1016.6868279569892
+        },
+        {
+          "year": 2024,
+          "month": 8,
+          "avg_renewable_pct": 36.065786528158434,
+          "avg_wind_mw": 7403.225806451613,
+          "avg_solar_mw": 960.1948924731183
+        },
+        {
+          "year": 2024,
+          "month": 9,
+          "avg_renewable_pct": 32.41378970224499,
+          "avg_wind_mw": 7289.888888888889,
+          "avg_solar_mw": 637.9930555555555
+        },
+        {
+          "year": 2024,
+          "month": 10,
+          "avg_renewable_pct": 28.511585250097756,
+          "avg_wind_mw": 7066.5625,
+          "avg_solar_mw": 374.6809895833333
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "avg_renewable_pct": 22.587481490768923,
+          "avg_wind_mw": 6281.888888888889,
+          "avg_solar_mw": 204.22222222222223
+        },
+        {
+          "year": 2024,
+          "month": 12,
+          "avg_renewable_pct": 23.603350394628357,
+          "avg_wind_mw": 6784.301075268817,
+          "avg_solar_mw": 115.13440860215054
+        },
+        {
+          "year": 2025,
+          "month": 1,
+          "avg_renewable_pct": 18.847721080537948,
+          "avg_wind_mw": 5805.1612903225805,
+          "avg_solar_mw": 173.3938172043011
+        },
+        {
+          "year": 2025,
+          "month": 2,
+          "avg_renewable_pct": 23.32416331436457,
+          "avg_wind_mw": 6897.142857142857,
+          "avg_solar_mw": 293.10267857142856
+        },
+        {
+          "year": 2025,
+          "month": 3,
+          "avg_renewable_pct": 24.037997192816935,
+          "avg_wind_mw": 6065.376344086021,
+          "avg_solar_mw": 699.7043010752689
+        },
+        {
+          "year": 2025,
+          "month": 4,
+          "avg_renewable_pct": 28.770767282121387,
+          "avg_wind_mw": 6500.430107526881,
+          "avg_solar_mw": 1071.0887096774193
+        },
+        {
+          "year": 2025,
+          "month": 5,
+          "avg_renewable_pct": 33.05877300714333,
+          "avg_wind_mw": 6970.645161290323,
+          "avg_solar_mw": 1163.380376344086
+        },
+        {
+          "year": 2025,
+          "month": 6,
+          "avg_renewable_pct": 35.80024546860936,
+          "avg_wind_mw": 7202.777777777777,
+          "avg_solar_mw": 1258.2430555555557
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "avg_renewable_pct": 31.692454132896927,
+          "avg_wind_mw": 6209.677419354839,
+          "avg_solar_mw": 1115.9543010752689
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "avg_renewable_pct": 33.00890069634297,
+          "avg_wind_mw": 6693.333333333333,
+          "avg_solar_mw": 983.8709677419355
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "avg_renewable_pct": 32.09127678610985,
+          "avg_wind_mw": 7108.111111111111,
+          "avg_solar_mw": 738.3055555555555
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "avg_renewable_pct": 23.472786554477064,
+          "avg_wind_mw": 5833.7037037037035,
+          "avg_solar_mw": 429.837962962963
+        }
+      ]
+    },
+    "carbon_intensity": {
+      "renewable_carbon_correlation": -1.0,
+      "cleanest_hour": 3,
+      "cleanest_carbon_gco2_kwh": 311.9355408597656,
+      "dirtiest_hour": 8,
+      "dirtiest_carbon_gco2_kwh": 367.1686147476869,
+      "hourly_carbon_breakdown": [
+        {
+          "hour": 0,
+          "avg_carbon": 327.2087643785279,
+          "avg_renewable": 35.083210177563465
+        },
+        {
+          "hour": 1,
+          "avg_carbon": 319.5653486737256,
+          "avg_renewable": 37.267043236078386
+        },
+        {
+          "hour": 2,
+          "avg_carbon": 314.8602094387191,
+          "avg_renewable": 38.61136873179457
+        },
+        {
+          "hour": 3,
+          "avg_carbon": 311.9355408597656,
+          "avg_renewable": 39.446988325781284
+        },
+        {
+          "hour": 4,
+          "avg_carbon": 317.0402835658097,
+          "avg_renewable": 37.98849040976865
+        },
+        {
+          "hour": 5,
+          "avg_carbon": 333.32152505797944,
+          "avg_renewable": 33.336707126291614
+        },
+        {
+          "hour": 6,
+          "avg_carbon": 353.14011845923835,
+          "avg_renewable": 27.67425186878901
+        },
+        {
+          "hour": 7,
+          "avg_carbon": 362.3775956726941,
+          "avg_renewable": 25.034972664944537
+        },
+        {
+          "hour": 8,
+          "avg_carbon": 367.1686147476869,
+          "avg_renewable": 23.66611007208948
+        },
+        {
+          "hour": 9,
+          "avg_carbon": 366.1544365228653,
+          "avg_renewable": 23.955875279181356
+        },
+        {
+          "hour": 10,
+          "avg_carbon": 360.54379706072234,
+          "avg_renewable": 25.558915125507973
+        },
+        {
+          "hour": 11,
+          "avg_carbon": 357.61301986023614,
+          "avg_renewable": 26.396280039932535
+        },
+        {
+          "hour": 12,
+          "avg_carbon": 350.82798617941995,
+          "avg_renewable": 28.334861091594327
+        },
+        {
+          "hour": 13,
+          "avg_carbon": 346.32410842642594,
+          "avg_renewable": 29.62168330673544
+        },
+        {
+          "hour": 14,
+          "avg_carbon": 344.620484250568,
+          "avg_renewable": 30.10843307126628
+        },
+        {
+          "hour": 15,
+          "avg_carbon": 347.65225516445264,
+          "avg_renewable": 29.242212810156442
+        },
+        {
+          "hour": 16,
+          "avg_carbon": 355.1036744292218,
+          "avg_renewable": 27.113235877365163
+        },
+        {
+          "hour": 17,
+          "avg_carbon": 363.21543061956186,
+          "avg_renewable": 24.795591251553738
+        },
+        {
+          "hour": 18,
+          "avg_carbon": 365.73568690500775,
+          "avg_renewable": 24.075518027140696
+        },
+        {
+          "hour": 19,
+          "avg_carbon": 367.077266221634,
+          "avg_renewable": 23.69220965096171
+        },
+        {
+          "hour": 20,
+          "avg_carbon": 366.9115177997726,
+          "avg_renewable": 23.739566342922124
+        },
+        {
+          "hour": 21,
+          "avg_carbon": 362.0409291943597,
+          "avg_renewable": 25.131163087325803
+        },
+        {
+          "hour": 22,
+          "avg_carbon": 352.71834477690635,
+          "avg_renewable": 27.79475863516958
+        },
+        {
+          "hour": 23,
+          "avg_carbon": 341.53135670538217,
+          "avg_renewable": 30.991040941319365
+        }
+      ]
+    },
+    "weather_impact": {
+      "cold_weather_demand_mw": 30377.82545124667,
+      "mild_weather_demand_mw": 27868.039385163644,
+      "hot_weather_demand_mw": 30172.88280300327,
+      "temperature_impact_breakdown": [
+        {
+          "temp_bucket": 15.0,
+          "avg_demand": 31286.56503751091,
+          "avg_wind": 6096.761041902605,
+          "avg_solar": 91.37032842582107
+        },
+        {
+          "temp_bucket": 15.0,
+          "avg_demand": 26130.821620326973,
+          "avg_wind": 7126.114424563729,
+          "avg_solar": 753.7685001104484
+        },
+        {
+          "temp_bucket": 35.0,
+          "avg_demand": 30322.997517622305,
+          "avg_wind": 6920.0,
+          "avg_solar": 3221.25
+        },
+        {
+          "temp_bucket": -5.0,
+          "avg_demand": 30377.82545124667,
+          "avg_wind": 5145.641025641025,
+          "avg_solar": 10.76923076923077
+        },
+        {
+          "temp_bucket": 25.0,
+          "avg_demand": 28312.607248266788,
+          "avg_wind": 6825.323741007194,
+          "avg_solar": 2260.3956834532373
+        },
+        {
+          "temp_bucket": 20.0,
+          "avg_demand": 26371.48369190946,
+          "avg_wind": 7072.516738873573,
+          "avg_solar": 1417.6920047262702
+        },
+        {
+          "temp_bucket": 5.0,
+          "avg_demand": 29961.055621139294,
+          "avg_wind": 6761.3494589433485,
+          "avg_solar": 177.86600891152133
+        },
+        {
+          "temp_bucket": 10.0,
+          "avg_demand": 27683.287190907246,
+          "avg_wind": 7114.516645896386,
+          "avg_solar": 310.54744525547443
+        },
+        {
+          "temp_bucket": 30.0,
+          "avg_demand": 30022.768088384237,
+          "avg_wind": 6619.870967741936,
+          "avg_solar": 2853.7741935483873
+        }
+      ]
+    }
+  }
+}

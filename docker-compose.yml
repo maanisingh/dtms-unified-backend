@@ -1,0 +1,69 @@
+version: '3.8'
+
+services:
+  # Unified Backend (replaces 4 separate services)
+  backend:
+    build: .
+    container_name: dtms-unified-backend
+    ports:
+      - "8200:8200"
+    environment:
+      DATABASE_URL: postgresql://dtms:dtms_secure_2025@postgres:5432/dtms_energy
+      REDIS_URL: redis://redis:6379/0
+      DEMO_MODE: "true"
+    volumes:
+      - ./ml/models:/app/ml/models
+      - ./ml/data:/app/ml/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import httpx; httpx.get('http://localhost:8200/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    restart: unless-stopped
+
+  # Database (PostgreSQL + TimescaleDB)
+  postgres:
+    image: timescale/timescaledb:latest-pg15
+    container_name: dtms-postgres
+    environment:
+      POSTGRES_USER: dtms
+      POSTGRES_PASSWORD: dtms_secure_2025
+      POSTGRES_DB: dtms_energy
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "dtms"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Redis (Caching)
+  redis:
+    image: redis:7-alpine
+    container_name: dtms-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  default:
+    name: dtms-network

@@ -1,0 +1,12 @@
+{
+  "model_type": "XGBoost",
+  "target": "wind_generation_mw",
+  "trained_at": "2025-10-16T17:01:37.039872",
+  "metrics": {
+    "mae": 2.1163775422862097,
+    "mape": 0.32687037265711333,
+    "rmse": 11.982290482780087,
+    "test_samples": 1757
+  },
+  "forecast_horizon": "48 hours"
+}

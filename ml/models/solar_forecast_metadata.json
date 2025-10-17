@@ -1,0 +1,12 @@
+{
+  "model_type": "XGBoost",
+  "target": "solar_generation_mw",
+  "trained_at": "2025-10-16T17:01:37.041475",
+  "metrics": {
+    "mae": 1.7502360462625053,
+    "mape": 0.4480796412677325,
+    "rmse": 3.4802832059093496,
+    "test_samples": 1757
+  },
+  "forecast_horizon": "48 hours"
+}

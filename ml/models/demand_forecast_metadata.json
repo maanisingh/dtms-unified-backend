@@ -1,0 +1,20 @@
+{
+  "model_type": "Prophet",
+  "trained_at": "2025-10-16T17:00:42.250414",
+  "metrics": {
+    "mae": 782.146968604254,
+    "mape": 2.9807857743522943,
+    "rmse": 973.3211442277341,
+    "test_samples": 168
+  },
+  "target": "demand_mw",
+  "forecast_horizon": "7 days (168 hours)",
+  "regressors": [
+    "temperature",
+    "wind_speed",
+    "solar_radiation",
+    "hour",
+    "day_of_week",
+    "month"
+  ]
+}
